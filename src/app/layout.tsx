@@ -24,7 +24,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className="flex flex-col justify-between bg-black relative text-white mx-auto max-w-screen-xl mt-40 pb-40 px-8">
+      <body className={`${anonymousPro.variable} ${firaMono.variable}`}>
         {children}
       </body>
     </html>
